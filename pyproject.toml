@@ -2,24 +2,24 @@
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/echo-inverse-luhmann-shoshin"
+Repository = "https://github.com/skupriienko/zettellink"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/echo-inverse-luhmann-shoshin/issues"
+Issues = "https://github.com/skupriienko/zettellink/issues"
 
 [build-system]
 requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "echo-inverse-luhmann-shoshin"
-version = "0.1.0"
-description = "OSS Apache-2.0 Echo Chamber Inverse Steelman Builder, Luhmann 2nd-Order Blind-Spot Mirror, Shoshin Prior-Free Anomaly Scanner, and System-Environment Coupling Drift Monitor."
+name = "zettellink"
+version = "0.1.1"
+description = "Escape echo chambers and silent knowledge-graph rot with inverse steelman hypotheses, Luhmann second-order vault blind-spot audits, Shoshin prior-free anomaly scanning, and coupling drift monitoring."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = []
 authors = [
-    { name = "TOKQOR Systems" }
+    { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
 ]
 keywords = ["luhmann", "zettelkasten", "steelman", "anomaly", "systems-theory", "mcp"]
 classifiers = [
@@ -31,8 +31,8 @@ classifiers = [
 ]
 
 [project.scripts]
-echo-inverse-luhmann-shoshin = "echo_inverse_luhmann_shoshin.cli:main"
-echo-inverse-luhmann-shoshin-mcp = "echo_inverse_luhmann_shoshin.mcp_server:main"
+zettellink = "zettellink.cli:main"
+zettellink-mcp = "zettellink.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -54,3 +54,7 @@ strict = true
 python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/zettellink"]
+tests_dir = ["tests"]

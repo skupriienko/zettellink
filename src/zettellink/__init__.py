@@ -1,4 +1,4 @@
-"""echo-inverse-luhmann-shoshin public API."""
+"""zettellink public API."""
 
 from __future__ import annotations
 
@@ -30,3 +30,5 @@ __all__ = [
     "monitor_coupling_drift",
     "scan_shoshin_anomalies",
 ]
+
+__version__ = "0.1.1"

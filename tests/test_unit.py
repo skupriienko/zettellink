@@ -1,4 +1,4 @@
-"""Unit tests for echo-inverse-luhmann-shoshin."""
+"""Unit tests for zettellink."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from echo_inverse_luhmann_shoshin import (
+from zettellink import (
     audit_luhmann_mirror,
     build_steelman_inverse,
     check_license_status,

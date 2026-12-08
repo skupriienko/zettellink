@@ -1,4 +1,4 @@
-"""Typed data models for echo-inverse-luhmann-shoshin."""
+"""Typed data models for zettellink."""
 
 from __future__ import annotations
 

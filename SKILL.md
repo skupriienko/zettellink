@@ -1,20 +1,20 @@
 ---
-name: echo-inverse-luhmann-shoshin
+name: zettellink
 description: OSS Apache-2.0 Echo Chamber Inverse steelman builder, Luhmann 2nd-order blind-spot mirror, Shoshin prior-free anomaly scanner, and system-environment coupling drift monitor.
 ---
 
-# echo-inverse-luhmann-shoshin
+# zettellink
 
 Zero-dependency Python CLI and MCP (`2026-07-28`) toolkit for epistemic counter-framing, Zettelkasten/OKF structural blind-spot detection, prior-free anomaly scanning, and system-environment coupling drift monitoring.
 
 ## CLI Usage
 
 ```bash
-echo-inverse-luhmann-shoshin steelman "Microservices always improve velocity"
-echo-inverse-luhmann-shoshin mirror ./vault
-echo-inverse-luhmann-shoshin shoshin samples.json
-echo-inverse-luhmann-shoshin observer coupling.json --emit-script
-echo-inverse-luhmann-shoshin-mcp
+zettellink steelman "Microservices always improve velocity"
+zettellink mirror ./vault
+zettellink shoshin samples.json
+zettellink observer coupling.json --emit-script
+zettellink-mcp
 ```
 
 ## Consolidated Capabilities

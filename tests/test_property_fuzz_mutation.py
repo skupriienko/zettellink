@@ -1,10 +1,10 @@
-"""Property, mutation, and fuzz tests for echo-inverse-luhmann-shoshin."""
+"""Property, mutation, and fuzz tests for zettellink."""
 
 from __future__ import annotations
 
 import random
 
-from echo_inverse_luhmann_shoshin import (
+from zettellink import (
     build_steelman_inverse,
     monitor_coupling_drift,
     scan_shoshin_anomalies,

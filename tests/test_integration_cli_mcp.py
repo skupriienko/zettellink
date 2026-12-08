@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from echo_inverse_luhmann_shoshin.cli import main as cli_main
-from echo_inverse_luhmann_shoshin.mcp_server import (
+from zettellink.cli import main as cli_main
+from zettellink.mcp_server import (
     MAX_PAYLOAD_BYTES,
     MCP_PROTOCOL_VERSION,
     handle_raw_line,

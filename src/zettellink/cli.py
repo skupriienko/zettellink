@@ -1,4 +1,4 @@
-"""CLI entrypoint for echo-inverse-luhmann-shoshin."""
+"""CLI entrypoint for zettellink."""
 
 from __future__ import annotations
 
@@ -15,9 +15,9 @@ from .engine import (
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Build argument parser for echo-inverse-luhmann-shoshin CLI."""
+    """Build argument parser for zettellink CLI."""
     parser = argparse.ArgumentParser(
-        prog="echo-inverse-luhmann-shoshin",
+        prog="zettellink",
         description=(
             "Echo Chamber Inverse steelman builder, Luhmann 2nd-order blind-spot mirror, "
             "Shoshin prior-free anomaly scanner, and coupling drift monitor."

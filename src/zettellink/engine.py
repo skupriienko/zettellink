@@ -1,4 +1,4 @@
-"""Core systems-theory, epistemic, and anomaly engines for echo-inverse-luhmann-shoshin."""
+"""Core systems-theory, epistemic, and anomaly engines for zettellink."""
 
 from __future__ import annotations
 
