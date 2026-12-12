@@ -7,12 +7,12 @@ Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
 Issues = "https://github.com/skupriienko/zettellink/issues"
 
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "zettellink"
-version = "0.1.1"
+version = "0.1.2"
 description = "Escape echo chambers and silent knowledge-graph rot with inverse steelman hypotheses, Luhmann second-order vault blind-spot audits, Shoshin prior-free anomaly scanning, and coupling drift monitoring."
 readme = "README.md"
 license = "Apache-2.0"
@@ -58,3 +58,6 @@ warn_unused_configs = true
 [tool.mutmut]
 paths_to_mutate = ["src/zettellink"]
 tests_dir = ["tests"]
+
+[tool.setuptools.package-data]
+zettellink = ["py.typed"]
