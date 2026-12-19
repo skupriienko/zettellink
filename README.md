@@ -16,6 +16,7 @@ pip install -e . --no-build-isolation --no-deps
 
 ```python
 """Quickstart example for zettellink."""
+
 from pathlib import Path
 import tempfile
 from zettellink import (

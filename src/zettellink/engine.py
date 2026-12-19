@@ -42,9 +42,7 @@ def build_steelman_inverse(claim: str) -> SteelmanReport:
         "Assumes second-order coordination or maintenance costs do not outweigh local gains.",
     ]
     if absolutes:
-        assumptions.append(
-            f"Universalizes claim via quantifier(s): {', '.join(absolutes)}."
-        )
+        assumptions.append(f"Universalizes claim via quantifier(s): {', '.join(absolutes)}.")
 
     softened = _ABSOLUTE_RE.sub("often", cleaned)
     steelman = (
@@ -87,9 +85,7 @@ def audit_luhmann_mirror(vault_path: Path) -> LuhmannMirrorReport:
 
     md_files = sorted(vault_path.rglob("*.md"))
     stems: dict[str, Path] = {p.stem.lower(): p for p in md_files}
-    rel_names: dict[str, str] = {
-        p.stem.lower(): str(p.relative_to(vault_path)) for p in md_files
-    }
+    rel_names: dict[str, str] = {p.stem.lower(): str(p.relative_to(vault_path)) for p in md_files}
 
     out_edges: dict[str, set[str]] = {k: set() for k in stems}
     in_edges: dict[str, set[str]] = {k: set() for k in stems}
@@ -114,12 +110,8 @@ def audit_luhmann_mirror(vault_path: Path) -> LuhmannMirrorReport:
                 if broken_ref not in broken_links:
                     broken_links.append(broken_ref)
 
-    isolated = sorted(
-        rel_names[k] for k in stems if not out_edges[k] and not in_edges[k]
-    )
-    sinks = sorted(
-        rel_names[k] for k in stems if in_edges[k] and not out_edges[k]
-    )
+    isolated = sorted(rel_names[k] for k in stems if not out_edges[k] and not in_edges[k])
+    sinks = sorted(rel_names[k] for k in stems if in_edges[k] and not out_edges[k])
 
     total_notes = len(md_files)
     blind_spot_ratio = len(isolated) / max(1, total_notes)
